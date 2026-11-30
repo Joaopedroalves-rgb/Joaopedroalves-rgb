@@ -3,34 +3,50 @@
 
 Estudante de Segurança Cibernética no Senac, com interesse em redes de computadores, infraestrutura de TI e segurança da informação.
 
-Atualmente desenvolvo projetos e laboratórios práticos enquanto busco minha primeira oportunidade profissional em tecnologia.
+Desenvolvo projetos e laboratórios práticos enquanto busco minha primeira oportunidade profissional em tecnologia.
+
+## Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="45" height="45" alt="Cisco" />
+  &nbsp;
+  <img src="https://skillicons.dev/icons?i=windows,linux,python,mysql,github" height="45" alt="Tecnologias" />
+</p>
 
 ## Conhecimentos
 
-**Redes**
-- TCP/IP, VLAN, DHCP, DNS, NAT e modelo OSI
+**Redes e infraestrutura**
+- TCP/IP, VLAN, DHCP, DNS, NAT e SVI
+- Modelo OSI
 - Cisco Packet Tracer
+- Segmentação de redes
 
-**Sistemas**
+**Sistemas operacionais**
 - Windows Server
-- Linux
+- Linux Debian
 - VirtualBox
 
-**Desenvolvimento**
-- Python, HTML, CSS e JavaScript
-- MySQL e SQLite
+**Programação e banco de dados**
+- Python
+- HTML, CSS e JavaScript
+- SQLite
+- MySQL (em aprendizado)
 - Git e GitHub
 
 ## Formação
 
-- Técnico em Segurança Cibernética — Senac (cursando)
-- Conceitos Básicos de Redes — Cisco Networking Academy (72h)
-- Lógica de Programação — Senac (48h)
+| Instituição | Curso |
+|---|---|
+| Senac | Técnico em Segurança Cibernética (cursando) |
+| Cisco Networking Academy | Conceitos Básicos de Redes — 72h |
+| Senac | Lógica de Programação — 48h |
 
 ## Contato
 
 - São Paulo, Brasil
-- Disponível para oportunidades em TI
+- E-mail: [ja0443087@gmail.com](mailto:ja0443087@gmail.com)
+- Disponível para estágio e oportunidades em TI.
+
 
 
 
