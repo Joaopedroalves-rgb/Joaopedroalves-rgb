@@ -7,11 +7,13 @@ Desenvolvo projetos e laboratórios práticos enquanto busco minha primeira opor
 
 ## Tecnologias e ferramentas
 
+
 <p align="left">
   <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="45" height="45" alt="Cisco" />
   &nbsp;
-  <img src="https://skillicons.dev/icons?i=windows,linux,python,mysql,github" height="45" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=windows,linux,debian,bash,python,mysql,sqlite,git,github" height="45" />
 </p>
+
 
 ## Conhecimentos
 
