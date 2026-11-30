@@ -1,18 +1,36 @@
-# 👨‍💻 João - developer
 
-🐍 Python  
-🌐 HTML | CSS | JavaScript  
+# Olá, sou João.
 
+Estudante de Segurança Cibernética no Senac, com interesse em redes de computadores, infraestrutura de TI e segurança da informação.
 
-<p align="center">
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="400">
-</p>
+Atualmente desenvolvo projetos e laboratórios práticos enquanto busco minha primeira oportunidade profissional em tecnologia.
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
-</p>
+## Conhecimentos
+
+**Redes**
+- TCP/IP, VLAN, DHCP, DNS, NAT e modelo OSI
+- Cisco Packet Tracer
+
+**Sistemas**
+- Windows Server
+- Linux
+- VirtualBox
+
+**Desenvolvimento**
+- Python, HTML, CSS e JavaScript
+- MySQL e SQLite
+- Git e GitHub
+
+## Formação
+
+- Técnico em Segurança Cibernética — Senac (cursando)
+- Conceitos Básicos de Redes — Cisco Networking Academy (72h)
+- Lógica de Programação — Senac (48h)
+
+## Contato
+
+- São Paulo, Brasil
+- Disponível para oportunidades em TI
+
 
 
